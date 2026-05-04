@@ -1,0 +1,47 @@
+[
+    {
+        "timestamp": "2026-05-04 20:00:46",
+        "city": "Bulacan",
+        "forecast_date": "2026-05-04",
+        "temperature": "29\u00b0C",
+        "temperature_min": "26\u00b0C",
+        "temperature_max": "32\u00b0C",
+        "condition": "Mostly Sunny",
+        "wind": "9 km/h",
+        "humidity": "69%",
+        "pressure": "1011 mbar",
+        "visibility": "8 km",
+        "dew_point": "23\u00b0C",
+        "feels_like": "32\u00b0C"
+    },
+    {
+        "timestamp": "2026-05-04 20:00:46",
+        "city": "Bulacan",
+        "forecast_date": "2026-05-05",
+        "temperature": "29\u00b0C",
+        "temperature_min": "26\u00b0C",
+        "temperature_max": "32\u00b0C",
+        "condition": "Mostly Sunny",
+        "wind": "9 km/h",
+        "humidity": "69%",
+        "pressure": "1011 mbar",
+        "visibility": "8 km",
+        "dew_point": "23\u00b0C",
+        "feels_like": "32\u00b0C"
+    },
+    {
+        "timestamp": "2026-05-04 20:00:47",
+        "city": "Bulacan",
+        "forecast_date": "2026-05-06",
+        "temperature": "29\u00b0C",
+        "temperature_min": "26\u00b0C",
+        "temperature_max": "32\u00b0C",
+        "condition": "Mostly Sunny",
+        "wind": "9 km/h",
+        "humidity": "69%",
+        "pressure": "1011 mbar",
+        "visibility": "8 km",
+        "dew_point": "23\u00b0C",
+        "feels_like": "32\u00b0C"
+    }
+]

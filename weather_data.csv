@@ -1,0 +1,4 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-05-04 19:59:33,Bulacan,2026-05-04,29°C,26°C,32°C,Mostly Sunny,9 km/h,69%,1011 mbar,8 km,23°C,32°C
+2026-05-04 19:59:43,Bulacan,2026-05-05,29°C,26°C,32°C,Mostly Sunny,9 km/h,69%,1011 mbar,8 km,23°C,32°C
+2026-05-04 19:59:54,Bulacan,2026-05-06,29°C,26°C,32°C,Mostly Sunny,9 km/h,69%,1011 mbar,8 km,23°C,32°C
